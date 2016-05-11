@@ -1,6 +1,6 @@
 Welcome to senior project, Remind.
 
-- [Description](ekeitho.com)
+- [Description](https://github.com/ekeitho/Project-Remind/wiki/Description)
 - [Intended Users](ekeitho.com)
 - [Why Remind?](ekeitho.com)
 - [Features](ekeitho.com)
