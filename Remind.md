@@ -1,0 +1,22 @@
+Welcome to senior project, Remind.
+
+- [Description](ekeitho.com)
+- [Intended Users](ekeitho.com)
+- [Why Remind?](ekeitho.com)
+- [Features](ekeitho.com)
+- User Interface Mocks / Why Is It Built That Way
+    * Present Page (main screen)
+        + [Present Page Mockup](ekeitho.com)
+        + [Present Page Why](ekeitho.com)
+    * Future Page
+        + [Future Page Mockup](ekeitho.com)
+        + [Future Page Why](ekeitho.com)
+    * Past Page
+        + [Past Page Mockup](ekeitho.com)
+        + [Past Page Why](ekeitho.com)
+- Key Considerations
+    * Whoa, using app usage permissions?
+    * Handling Data Persistence
+    * Corner Cases in User Experience
+    * Libraries I'll Be Using
+-
