@@ -1,0 +1,1 @@
+Our phones distract most of us and that’s why there is, Remind. Become more aware of your app usage with a beautiful design and set helpful reminders to not be distracted for too long. Long click items to tag them under distraction / productive apps in order to sort them or to share items to brag how well you did during the day on your phone.
