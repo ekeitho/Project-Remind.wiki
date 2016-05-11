@@ -19,4 +19,13 @@ Welcome to senior project, Remind.
     * Handling Data Persistence
     * Corner Cases in User Experience
     * Libraries I'll Be Using
--
+- Required Tasks
+    * Project Setup
+    * Implement UI for Each Activity and Fragment
+    * Build Database and Content Provider
+    * Build Present Activity (main activity)
+    * Build Future Fragment
+    * Build Past Fragment
+    * Build Widget
+    * Build Tablet UI
+    * Integrate AdMob, Google Analytics, and Product Flavors
