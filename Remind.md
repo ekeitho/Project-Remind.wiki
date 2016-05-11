@@ -1,13 +1,13 @@
 Welcome to senior project, Remind.
 
 - [Description](https://github.com/ekeitho/Project-Remind/wiki/Description)
-- [Intended Users](ekeitho.com)
-- [Why Remind?](ekeitho.com)
-- [Features](ekeitho.com)
+- [Intended Users](https://github.com/ekeitho/Project-Remind/wiki/Intended-Users)
+- [Why Remind?](https://github.com/ekeitho/Project-Remind/wiki/Why-Remind%3F)
+- [Features](https://github.com/ekeitho/Project-Remind/wiki/Features)
 - User Interface Mocks / Why Is It Built That Way
     * Present Page (main screen)
-        + [Present Page Mockup](ekeitho.com)
-        + [Present Page Why](ekeitho.com)
+        + [Present Page Mockup](https://github.com/ekeitho/Project-Remind/wiki/Present-Page#mockups-and-usage)
+        + [Present Page Why](https://github.com/ekeitho/Project-Remind/wiki/Present-Page#why-is-it-built-this-way)
     * Future Page
         + [Future Page Mockup](ekeitho.com)
         + [Future Page Why](ekeitho.com)
